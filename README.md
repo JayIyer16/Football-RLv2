@@ -1,6 +1,6 @@
 # football_rl
 
-Environment for our rl pro.
+Environment for our RL project.
 One play is one episode. It needs only numpy and pygame
 
 ```
