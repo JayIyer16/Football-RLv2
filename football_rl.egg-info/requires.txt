@@ -1,0 +1,7 @@
+numpy
+
+[render]
+pygame
+
+[test]
+pytest
